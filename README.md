@@ -1,6 +1,6 @@
 # LEARNING.AI – UI Mockup
 
-A clickable mobile mockup of **MiLearning.AI**, an AI learning agent built as a module inside an enterprise employee app.
+A clickable mobile mockup of **Learning.AI**, an AI learning agent built as a module inside an enterprise employee app.
 
 **The problem:** L&D spends heavily on creating content for the central LMS, in-house or through vendors. Most of it is generic, so it rarely fits what a given employee needs. Individual learning plans stay fragmented and need repeated HRBP or L&D follow-up.
 
