@@ -1,4 +1,4 @@
-# MiLearning.AI – UI Mockup
+# LEARNING.AI – UI Mockup
 
 A clickable mobile mockup of **MiLearning.AI**, an AI learning agent built as a module inside an enterprise employee app.
 
